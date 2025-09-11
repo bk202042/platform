@@ -18,11 +18,11 @@ export default async function Home() {
   // Fetch featured properties on the server
   const rentResult = await getPropertyListings({
     propertyType: "월세",
-    limit: 3,
+    limit: 6,
   });
   const buyResult = await getPropertyListings({
     propertyType: "매매",
-    limit: 3,
+    limit: 6,
   });
 
   // Get total properties count on the server
