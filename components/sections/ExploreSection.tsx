@@ -12,37 +12,19 @@ const cities: CitiesData[] = [
     name: "Ho Chi Minh City",
     imageUrl:
       "https://images.unsplash.com/photo-1583417319070-4a69db38a482?q=80&w=2070&auto=format&fit=crop",
-    propertyCount: 24,
+    propertyCount: 4,
   },
   {
     name: "Hanoi",
     imageUrl:
       "https://images.unsplash.com/photo-1509030450996-dd1a26dda07a?q=80&w=3023&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    propertyCount: 18,
-  },
-  {
-    name: "Hai Phong",
-    imageUrl:
-      "https://images.unsplash.com/photo-1570559120097-e6c3388329e6?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    propertyCount: 14,
+    propertyCount: 2,
   },
   {
     name: "Da Nang",
     imageUrl:
       "https://images.unsplash.com/photo-1564596823821-79b97151055e?q=80&w=2070&auto=format&fit=crop",
-    propertyCount: 12,
-  },
-  {
-    name: "Nha Trang",
-    imageUrl:
-      "https://images.unsplash.com/photo-1540611025311-01df3cef54b5?q=80&w=2070&auto=format&fit=crop",
-    propertyCount: 8,
-  },
-  {
-    name: "Hoi An",
-    imageUrl:
-      "https://images.unsplash.com/photo-1558334466-afce6bf36c69?q=80&w=2940&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-    propertyCount: 6,
+    propertyCount: 2,
   },
 ];
 
