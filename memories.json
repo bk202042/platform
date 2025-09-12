@@ -3429,7 +3429,46 @@
       "lastAccessed": "2025-09-11T02:28:57.941Z",
       "lastVerified": "2025-09-11T02:28:57.941Z",
       "status": "fresh"
+    },
+    {
+      "id": "mem_1757646996760_01ov04sc9",
+      "content": "Successfully modified Da Nang apartment list in Supabase database:\n\nREMOVED:\n- 무옹탄 럭셔리 다낭 (apt20) - had 1 community post that was updated to have null apartment_id\n- 하얏트 리젠시 다낭 (dddddddd-dddd-dddd-dddd-dddddddddddd) - no dependencies\n\nADDED:\n- 골든베이 (Golden Bay) as apt74 - Located in Hai Chau District  \n- 사파이어 (Sapphire) as apt75 - Located in Ngu Hanh Son District\n\nVERIFICATION COMPLETE:\n- Da Nang now has exactly 6 apartments (4 existing + 2 new)\n- All database foreign key constraints properly handled\n- Community posts preserved with null apartment associations\n- New apartments follow existing naming and localization patterns",
+      "type": "general",
+      "tags": [
+        "general",
+        "database",
+        "supabase",
+        "danang",
+        "apartments",
+        "community"
+      ],
+      "timestamp": "2025-09-12T03:16:36.760Z",
+      "context": "Database modification completed using Supabase MCP tools - apartment management for community page",
+      "accessCount": 0,
+      "lastAccessed": "2025-09-12T03:16:36.760Z",
+      "lastVerified": "2025-09-12T03:16:36.760Z",
+      "status": "fresh"
+    },
+    {
+      "id": "mem_1757647152719_4gmjrrtkf",
+      "content": "Successfully added new apartment \"스플렌도라\" (Splendora) to Hanoi city in Supabase database:\n\nADDED TO HANOI:\n- 스플렌도라 (Splendora) as apt76\n- Location: Ba Dinh District (바딘구)  \n- Korean name: 스플렌도라\n- English name: Splendora\n- Slug: splendora-hanoi\n\nVERIFICATION COMPLETE:\n- Hanoi now has 27 total apartments (26 existing + 1 new)\n- New apartment follows existing naming and localization patterns\n- Properly inserted with all required fields including district information\n- Available in community page apartment selector",
+      "type": "general",
+      "tags": [
+        "general",
+        "database",
+        "supabase",
+        "hanoi",
+        "apartments",
+        "community",
+        "splendora"
+      ],
+      "timestamp": "2025-09-12T03:19:12.719Z",
+      "context": "Added new Splendora apartment to Hanoi using Supabase MCP tools",
+      "accessCount": 0,
+      "lastAccessed": "2025-09-12T03:19:12.719Z",
+      "lastVerified": "2025-09-12T03:19:12.719Z",
+      "status": "fresh"
     }
   ],
-  "lastUpdated": "2025-09-11T02:28:57.941Z"
+  "lastUpdated": "2025-09-12T03:19:12.719Z"
 }

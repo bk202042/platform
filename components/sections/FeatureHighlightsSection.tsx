@@ -34,7 +34,7 @@ const features: FeatureHighlight[] = [
     description:
       "지역 정보, 편의 시설 및 관심 장소와 함께 다양한 동네를 발견해보세요.",
     ctaText: "더 알아보기",
-    ctaLink: "#", // Placeholder link, adjust as needed
+    ctaLink: "/community", // Link to community page
   },
 ];
 
