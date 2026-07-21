@@ -3468,7 +3468,28 @@
       "lastAccessed": "2025-09-12T03:19:12.719Z",
       "lastVerified": "2025-09-12T03:19:12.719Z",
       "status": "fresh"
+    },
+    {
+      "id": "mem_1757996186067_pdf04zqfx",
+      "content": "Successfully added two new apartments to Ho Chi Minh City using Supabase MCP tools:\n\nADDED TO HO CHI MINH CITY (city_id: 'hcm'):\n\n1. 원베란다 (One Veranda) - apt77:\n   - Korean name: 원베란다\n   - English name: One Veranda\n   - Location: District 2 (Thu Duc) - 2군(투득시)\n   - Slug: one-veranda-hcm\n\n2. 게이트웨이 (Gateway) - apt78:\n   - Korean name: 게이트웨이\n   - English name: Gateway\n   - Location: District 1 - 1군\n   - Slug: gateway-hcm\n\nVERIFICATION COMPLETE:\n- Ho Chi Minh City now has 39 total apartments (37 + 2 new)\n- Apartments follow established naming patterns with Korean/English names\n- Both apartments properly inserted with district information\n- Available in community page apartment selector\n- Followed sequential ID pattern (apt77, apt78 after apt76)\n\nDATABASE REASONING PROCESS:\n1. Identified HCM city_id as 'hcm'\n2. Analyzed 37 existing apartments to understand data patterns\n3. Found next available IDs (apt77, apt78) after apt76 (Splendora in Hanoi)\n4. Inserted apartments following established patterns with district info\n5. Verified successful insertion and correct total count",
+      "type": "concept",
+      "tags": [
+        "concept",
+        "database",
+        "supabase",
+        "ho-chi-minh",
+        "apartments",
+        "community",
+        "one-veranda",
+        "gateway"
+      ],
+      "timestamp": "2025-09-16T04:16:26.066Z",
+      "context": "Added One Veranda and Gateway apartments to Ho Chi Minh City using systematic database analysis",
+      "accessCount": 0,
+      "lastAccessed": "2025-09-16T04:16:26.066Z",
+      "lastVerified": "2025-09-16T04:16:26.066Z",
+      "status": "fresh"
     }
   ],
-  "lastUpdated": "2025-09-12T03:19:12.719Z"
+  "lastUpdated": "2025-09-16T04:16:26.066Z"
 }
