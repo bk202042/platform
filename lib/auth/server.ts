@@ -1,21 +1,21 @@
 import { createClient } from "@/lib/supabase/server";
-import { User } from "@supabase/supabase-js";
+import type { User } from "@supabase/supabase-js";
 
 export async function getSessionUser(): Promise<User | null> {
   const supabase = await createClient();
   
   // Use getClaims() for improved performance with JWT signing keys
-  const {
-    data,
-    error
-  } = await supabase.auth.getClaims();
+  const { data, error } = await supabase.auth.getClaims();
   
-  if (error || !data?.claims) {
-    console.error('AUTH|getSessionUser|failed:', error?.message || 'No claims found');
+  if (error) {
+    console.error("AUTH|getSessionUser|failed:", error.message);
     return null;
   }
   
-  const claims = data.claims;
+  const claims = data?.claims;
+  if (!claims?.sub) {
+    return null;
+  }
   
   // Convert claims to User object format for backward compatibility
   const user: User = {
@@ -33,7 +33,6 @@ export async function getSessionUser(): Promise<User | null> {
     user_metadata: claims.user_metadata || {}
   };
   
-  console.log('AUTH|getSessionUser|success:', user.id);
   return user;
 }
 

@@ -1945,7 +1945,7 @@ export async function invalidateUserPostCaches(userId: string, tags?: string[]) 
   const tagsToInvalidate = tags || defaultTags;
   
   tagsToInvalidate.forEach(tag => {
-    revalidateTag(tag);
+    revalidateTag(tag, "max");
   });
 }
 

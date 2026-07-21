@@ -1,16 +1,10 @@
-import { dirname } from "path";
-import { fileURLToPath } from "url";
-import { FlatCompat } from "@eslint/eslintrc";
+import { defineConfig, globalIgnores } from "eslint/config";
+import nextVitals from "eslint-config-next/core-web-vitals";
+import nextTypeScript from "eslint-config-next/typescript";
 
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
-
-const compat = new FlatCompat({
-  baseDirectory: __dirname,
-});
-
-const eslintConfig = [
-  ...compat.extends("next/core-web-vitals", "next/typescript"),
+const eslintConfig = defineConfig([
+  ...nextVitals,
+  ...nextTypeScript,
   {
     files: ["**/*.ts", "**/*.tsx"],
     rules: {
@@ -21,7 +15,14 @@ const eslintConfig = [
           "varsIgnorePattern": "^_",
           "caughtErrorsIgnorePattern": "^_"
         }
-      ]
+      ],
+      // React 19's compiler-oriented rules reveal existing technical debt.
+      // Keep them visible without making the framework upgrade itself fail.
+      "react-hooks/error-boundaries": "warn",
+      "react-hooks/preserve-manual-memoization": "warn",
+      "react-hooks/refs": "warn",
+      "react-hooks/set-state-in-effect": "warn",
+      "react-hooks/static-components": "warn",
     }
   },
   {
@@ -30,6 +31,11 @@ const eslintConfig = [
       "react/no-inline-styles": "off",
     },
   },
-];
+  globalIgnores([
+    "docs/**",
+    "scripts/**",
+    "public/sw.js",
+  ]),
+]);
 
 export default eslintConfig;

@@ -3,10 +3,18 @@ import { Resend } from "resend";
 import { RequestInfoSchema } from "@/lib/validation/request-info";
 import RequestInfoEmail from "@/app/emails/RequestInfoEmail";
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+function getResend() {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    throw new Error("RESEND_API_KEY environment variable is not set");
+  }
+
+  return new Resend(apiKey);
+}
 
 export async function POST(req: NextRequest) {
   try {
+    const resend = getResend();
     const body = await req.json();
     const result = RequestInfoSchema.safeParse(body);
 

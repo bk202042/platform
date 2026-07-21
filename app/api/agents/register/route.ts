@@ -5,12 +5,14 @@ import { registerAgent } from "@/lib/data/agent";
 import AgentRegistrationEmail from "@/app/emails/AgentRegistrationEmail";
 import "server-only";
 
-// Check if RESEND_API_KEY is properly set
-if (!process.env.RESEND_API_KEY) {
-  console.error("RESEND_API_KEY environment variable is not set");
-}
+function getResend() {
+  const apiKey = process.env.RESEND_API_KEY;
+  if (!apiKey) {
+    throw new Error("RESEND_API_KEY environment variable is not set");
+  }
 
-const resend = new Resend(process.env.RESEND_API_KEY);
+  return new Resend(apiKey);
+}
 
 export async function POST(request: NextRequest) {
   try {
@@ -73,6 +75,8 @@ export async function POST(request: NextRequest) {
 
     // Send email notification
     try {
+      const resend = getResend();
+
       // Validate required email fields
       const adminEmail = process.env.ADMIN_EMAIL || "admin@bkmind.com";
       const fromEmail = process.env.FROM_EMAIL || "admin@bkmind.com";
